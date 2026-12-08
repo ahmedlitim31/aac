@@ -1,0 +1,6 @@
+{
+  "name": "Algorithmique Avancée & Complexité — Guide d'examen",
+  "description": "Notes de cours, algorithmes, exercices corrigés par type de question et fiche de synthèse pour préparer l'examen d'Algorithmique Avancée et Complexité.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
