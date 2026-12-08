@@ -20,19 +20,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
       - name: Install dependencies
-        run: npm install
+        run: bun install --frozen-lockfile
       - name: Build
         env:
           VITE_BASE_PATH: "${{ steps.pages.outputs.base_path }}/"
-        run: npm run build
+        run: bun run build
       - name: Enable SPA fallback for direct routes
         run: cp dist/index.html dist/404.html
       - name: Upload artifact
